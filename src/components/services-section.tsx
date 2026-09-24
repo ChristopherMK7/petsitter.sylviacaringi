@@ -199,7 +199,7 @@ export function ServicesSection() {
                   </div>
                   <div className="flex flex-1 p-7 sm:p-8 lg:p-9">
                     <div className="max-w-lg">
-                      <div className="inline-flex h-12 w-12 items-center justify-center rounded-[1rem] bg-primary/10 text-primary">
+                      <div className="inline-flex h-12 w-12 items-center justify-center rounded-full bg-primary/10 text-primary">
                         <service.icon className="h-6 w-6" />
                       </div>
                       <h3 className="mt-5 font-display text-2xl leading-[1.04] tracking-[-0.03em] text-card-foreground sm:text-3xl lg:text-4xl">

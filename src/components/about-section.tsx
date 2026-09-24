@@ -36,14 +36,14 @@ export function AboutSection() {
               </h2>
             </WipeReveal>
             <Reveal delay={120}>
-            <p className="mt-6 text-pretty leading-relaxed text-muted-foreground">
+            <p className="mt-6 max-w-prose text-pretty leading-relaxed text-muted-foreground">
               Sou <span className="font-semibold text-foreground">{CONTACT.name}</span>,
               apaixonada por animais e dedicada a oferecer um cuidado que vai
               muito além de alimentar e passear: é sobre manter a rotina do
               seu pet, respeitar sua personalidade e trazer tranquilidade
               para quem precisa se ausentar.
             </p>
-            <p className="mt-4 text-pretty leading-relaxed text-muted-foreground">
+            <p className="mt-4 max-w-prose text-pretty leading-relaxed text-muted-foreground">
               Meu diferencial é a atenção próxima e o acompanhamento
               constante — a cada visita, você recebe fotos, vídeos e um
               checklist do que foi feito, para acompanhar tudo de onde você

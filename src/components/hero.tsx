@@ -34,7 +34,7 @@ export function Hero() {
               )}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-xl bg-primary px-7 py-3.5 text-sm font-bold text-on-primary shadow-[0_10px_22px_rgba(66,108,255,0.28)] transition-[transform,filter] hover:-translate-y-0.5 hover:brightness-95 active:scale-95 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
+              className="inline-flex items-center gap-2 rounded-xl bg-primary-strong px-7 py-3.5 text-sm font-bold text-on-primary shadow-[0_10px_22px_rgba(66,108,255,0.28)] transition-[transform,filter] hover:-translate-y-0.5 hover:brightness-90 active:scale-95 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
             >
               <WhatsAppIcon className="h-4 w-4" />
               Agendar Consulta Gratuita

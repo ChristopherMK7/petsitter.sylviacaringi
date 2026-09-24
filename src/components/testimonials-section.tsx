@@ -28,8 +28,8 @@ export function TestimonialsSection() {
           delay={90}
           className="mt-14 flex flex-col items-center gap-5 rounded-2xl border border-dashed border-primary/40 bg-card px-8 py-14 text-center shadow-[0_14px_34px_rgba(16,31,70,0.07)]"
         >
-          <span className="flex h-14 w-14 items-center justify-center rounded-full bg-primary/10 text-primary">
-            <ReportIcon className="h-7 w-7" />
+          <span className="flex h-12 w-12 items-center justify-center rounded-full bg-primary/10 text-primary">
+            <ReportIcon className="h-6 w-6" />
           </span>
           <div className="max-w-md">
             <p className="font-display text-lg leading-none tracking-[-0.02em] text-foreground">

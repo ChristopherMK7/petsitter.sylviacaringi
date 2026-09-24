@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, type MouseEvent } from "react";
 import Link from "next/link";
 import { Menu, X } from "lucide-react";
 import { CONTACT, waLink } from "@/lib/contact";
@@ -14,8 +14,24 @@ const NAV = [
   { href: "#faq", label: "Dúvidas" },
 ];
 
+// Sticky header is ~77px tall; stop a little below it instead of flush.
+const SCROLL_OFFSET = -96;
+
 export function SiteHeader() {
   const [open, setOpen] = useState(false);
+
+  function handleNavClick(event: MouseEvent<HTMLAnchorElement>, href: string) {
+    const target = document.querySelector(href);
+    if (!target) return;
+    event.preventDefault();
+    if (window.lenisInstance) {
+      window.lenisInstance.scrollTo(href, { offset: SCROLL_OFFSET });
+    } else {
+      const top = target.getBoundingClientRect().top + window.scrollY + SCROLL_OFFSET;
+      window.scrollTo({ top, behavior: "smooth" });
+    }
+    history.pushState(null, "", href);
+  }
 
   return (
     <header className="sticky top-0 z-50 border-b border-border bg-background/95 backdrop-blur">
@@ -23,7 +39,10 @@ export function SiteHeader() {
         <Link
           href="#top"
           className="group flex min-h-11 items-center gap-2"
-          onClick={() => setOpen(false)}
+          onClick={(event) => {
+            setOpen(false);
+            handleNavClick(event, "#top");
+          }}
         >
           <PawGlyph className="h-6 w-6 text-primary transition-transform duration-300 group-hover:-rotate-12 group-hover:scale-110" />
           <span className="font-display text-lg font-semibold tracking-wide text-foreground">
@@ -36,6 +55,7 @@ export function SiteHeader() {
             <Link
               key={item.href}
               href={item.href}
+              onClick={(event) => handleNavClick(event, item.href)}
               className="group relative py-1 text-sm font-medium text-muted-foreground transition-colors hover:text-primary"
             >
               {item.label}
@@ -79,7 +99,10 @@ export function SiteHeader() {
               <Link
                 key={item.href}
                 href={item.href}
-                onClick={() => setOpen(false)}
+                onClick={(event) => {
+                  setOpen(false);
+                  handleNavClick(event, item.href);
+                }}
                 className="flex min-h-11 items-center rounded-lg px-2 py-2.5 text-sm font-medium text-muted-foreground transition-colors hover:bg-muted hover:text-primary"
               >
                 {item.label}

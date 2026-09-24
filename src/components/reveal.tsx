@@ -44,6 +44,10 @@ export function Reveal({
               start: "top 92%",
               toggleActions: "play none none none",
               once: true,
+              // Lenis-driven anchor jumps and fast scroll can cross the
+              // start/end range within a single tick; without this, the
+              // element never fires "enter" and stays hidden forever.
+              fastScrollEnd: true,
             },
           },
         );

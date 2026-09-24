@@ -7,6 +7,12 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 
 gsap.registerPlugin(ScrollTrigger);
 
+declare global {
+  interface Window {
+    lenisInstance?: Lenis;
+  }
+}
+
 /** Wires Lenis inertial scrolling into GSAP's ticker so ScrollTrigger stays in sync. */
 export function SmoothScroll() {
   useEffect(() => {
@@ -19,6 +25,11 @@ export function SmoothScroll() {
       touchMultiplier: 1.1,
     });
 
+    // Exposed so anchor links (site-header) can drive scroll through Lenis's
+    // own API instead of the native hash jump, which Lenis's next tick
+    // otherwise silently overrides back to the old position.
+    window.lenisInstance = lenis;
+
     lenis.on("scroll", ScrollTrigger.update);
 
     const update = (time: number) => lenis.raf(time * 1000);
@@ -27,6 +38,7 @@ export function SmoothScroll() {
 
     return () => {
       lenis.destroy();
+      window.lenisInstance = undefined;
       gsap.ticker.remove(update);
     };
   }, []);
