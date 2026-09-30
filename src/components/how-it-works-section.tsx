@@ -11,27 +11,27 @@ gsap.registerPlugin(useGSAP, ScrollTrigger);
 const STEPS = [
   {
     number: "1",
-    title: "Contato Inicial",
+    title: "Contato inicial",
     description:
-      "Você nos conta sobre as necessidades do seu pet e as datas desejadas.",
+      "Você me conta o que o seu pet precisa e em quais datas.",
   },
   {
     number: "2",
-    title: "Visita Técnica de Apresentação",
+    title: "Visita técnica de apresentação",
     description:
-      "Encontro presencial sem custo ou obrigação para nos conhecermos e alinharmos os detalhes da rotina.",
+      "Um encontro presencial, sem custo e sem compromisso, para nos conhecermos e combinarmos os detalhes da rotina.",
   },
   {
     number: "3",
-    title: "Período de Atendimento",
+    title: "Período de atendimento",
     description:
-      "Visitas pontuais com registro completo em fotos e vídeos, do início ao fim.",
+      "Visitas pontuais, com registro em fotos e vídeos do início ao fim.",
   },
   {
     number: "4",
-    title: "Retorno Tranquilo",
+    title: "Retorno tranquilo",
     description:
-      "Seu pet feliz, calmo e esperando por você no conforto do lar.",
+      "Seu pet bem, calmo e esperando por você em casa.",
   },
 ];
 

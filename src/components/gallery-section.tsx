@@ -55,10 +55,10 @@ export function GallerySection() {
       <div className="mx-auto max-w-6xl px-6">
         <Reveal className="max-w-2xl">
           <h2 className="font-display text-4xl leading-[0.98] tracking-[-0.04em] text-balance text-foreground sm:text-5xl">
-            Pequenos momentos. Muito amor envolvido.
+            Pequenos momentos do dia a dia
           </h2>
           <p className="mt-4 text-pretty text-muted-foreground">
-            Uma prévia de dias leves, patas felizes e companhia boa.
+            Uma prévia do que você vai ver nos registros das visitas.
           </p>
         </Reveal>
         <div className="mt-14 grid grid-cols-2 items-start gap-3 sm:gap-5 lg:grid-cols-4">
@@ -79,7 +79,7 @@ export function GallerySection() {
             </Reveal>
           ))}
         </div>
-        <p className="mt-5 text-sm text-muted-foreground">Imagens demonstrativas — em breve, registros dos atendimentos da Sylvia.</p>
+        <p className="mt-5 text-sm text-muted-foreground">Imagens demonstrativas. Em breve, registros reais dos atendimentos da Sylvia.</p>
       </div>
     </section>
   );

@@ -15,16 +15,16 @@ export function Hero() {
       />
       <div className="mx-auto grid max-w-6xl items-center gap-12 px-6 py-20 lg:grid-cols-[1.1fr_0.9fr] lg:py-28">
         <Reveal className="max-w-xl text-left">
-          <p className="text-sm font-bold text-primary">Cuidado com tempo, atenção e muito afeto.</p>
+          <p className="text-sm font-bold text-primary">Cuidado com tempo e muito afeto.</p>
           <h1 className="mt-5 font-display text-5xl leading-[0.98] tracking-[-0.04em] text-balance text-foreground sm:text-6xl lg:text-7xl">
             Pet Sitter de confiança no{" "}
             <span className="text-primary">conforto do seu lar</span>
           </h1>
 
           <p className="mt-6 max-w-lg text-pretty text-base leading-relaxed text-muted-foreground sm:text-lg">
-            Cuidado humanizado, passeios revigorantes e atenção exclusiva
-            para cães e gatos quando você precisar se ausentar. Cuidado que
-            acolhe, amor que permanece.
+            Visitas em casa e passeios para cães e gatos enquanto você está
+            fora, com atenção só para o seu pet. Cuidado que acolhe, amor que
+            permanece.
           </p>
 
           <div className="mt-10 flex flex-col items-start gap-4 sm:flex-row">
@@ -37,7 +37,7 @@ export function Hero() {
               className="inline-flex items-center gap-2 rounded-xl bg-primary-strong px-7 py-3.5 text-sm font-bold text-on-primary shadow-[0_10px_22px_rgba(66,108,255,0.28)] transition-[transform,filter] hover:-translate-y-0.5 hover:brightness-90 active:scale-95 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
             >
               <WhatsAppIcon className="h-4 w-4" />
-              Agendar Consulta Gratuita
+              Agendar consulta gratuita
             </Link>
             <Link
               href={instagramLink}
@@ -52,8 +52,8 @@ export function Hero() {
 
           <p className="mt-6 flex items-center gap-3 text-sm text-muted-foreground">
             <span aria-hidden="true" className="h-px w-8 bg-border" />
-            Viaje com o coração tranquilo — seu pet em mãos carinhosas e
-            responsáveis.
+            Pode viajar tranquilo. Seu pet fica em casa e eu cuido dele com
+            carinho.
           </p>
         </Reveal>
 

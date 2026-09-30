@@ -36,15 +36,14 @@ export function TestimonialsSection() {
               Os primeiros depoimentos estão a caminho
             </p>
             <p className="mt-2 text-pretty text-sm leading-relaxed text-muted-foreground">
-              Cada visita já gera um relatório com fotos e checklist para o
-              tutor — é essa rotina registrada que vai virar depoimento aqui.
-              Enquanto isso, converse com a Sylvia e conheça o processo antes
-              de decidir.
+              Cada visita gera um relatório com fotos e checklist para o
+              tutor. Enquanto os depoimentos não chegam, chame a Sylvia no
+              WhatsApp e conheça o processo antes de decidir.
             </p>
           </div>
           <Link
             href={waLink(
-              "Olá, Sylvia! Ainda não vi depoimentos no site — pode me contar como funciona o acompanhamento das visitas?",
+              "Olá, Sylvia! Ainda não vi depoimentos no site. Pode me contar como funciona o acompanhamento das visitas?",
             )}
             target="_blank"
             rel="noopener noreferrer"

@@ -8,27 +8,27 @@ const FAQS = [
   {
     question: "Com que antecedência devo reservar?",
     answer:
-      "O ideal é entrar em contato assim que souber suas datas de viagem ou ausência, para garantirmos a visita técnica de apresentação com calma antes do início do atendimento.",
+      "O ideal é falar comigo assim que souber as datas da viagem ou da ausência. Assim dá tempo de fazer a visita técnica de apresentação com calma antes de o atendimento começar.",
   },
   {
     question: "Quanto custa o atendimento?",
     answer:
-      "Os valores são sob consulta, porque cada atendimento é personalizado conforme o serviço (visitas, passeios ou os dois), a frequência e as necessidades do seu pet. Na visita técnica — gratuita e sem compromisso — entendemos sua rotina e te passamos um orçamento fechado pelo WhatsApp.",
+      "Os valores são sob consulta, porque cada atendimento depende do serviço (visitas, passeios ou os dois), da frequência e das necessidades do seu pet. Na visita técnica, que é gratuita e sem compromisso, conheço sua rotina e envio um orçamento fechado pelo WhatsApp.",
   },
   {
-    question: "Vocês cuidam de pets idosos ou com necessidades especiais?",
+    question: "Você cuida de pets idosos ou com necessidades especiais?",
     answer:
-      "Sim. Conversamos sobre a rotina, saúde e limitações do seu pet na visita técnica para adaptar o cuidado — incluindo administração de medicamentos e alimentação especial.",
+      "Sim. Na visita técnica conversamos sobre a rotina, a saúde e as limitações do seu pet, e eu adapto o cuidado, inclusive com medicamentos e alimentação especial.",
   },
   {
     question: "Como é feita a entrega e guarda das chaves com segurança?",
     answer:
-      "A combinação é feita pessoalmente na visita técnica, com total transparência sobre como e quando as chaves são usadas durante o período de atendimento.",
+      "Combinamos pessoalmente na visita técnica, e eu explico com clareza como e quando as chaves serão usadas durante o atendimento.",
   },
   {
     question: "O que acontece em caso de emergência veterinária?",
     answer:
-      "Você é contatado imediatamente e, com sua autorização prévia, o pet é levado ao veterinário de confiança da família ou ao mais próximo disponível.",
+      "Você é avisado na hora e, com sua autorização prévia, o pet vai ao veterinário de confiança da família ou ao mais próximo disponível.",
   },
 ];
 

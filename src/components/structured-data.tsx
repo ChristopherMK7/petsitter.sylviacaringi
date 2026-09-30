@@ -6,7 +6,7 @@ export function StructuredData() {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
     "@id": `${SITE_URL}/#pet-sitting-service`,
-    name: `${CONTACT.name} — Pet Sitter & Dog Walker`,
+    name: `${CONTACT.name} | Pet Sitter & Dog Walker`,
     description: SITE_DESCRIPTION,
     url: SITE_URL,
     image: `${SITE_URL}/opengraph-image`,

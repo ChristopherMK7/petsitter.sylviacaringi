@@ -20,33 +20,33 @@ const SERVICES = [
     icon: HouseVisitIcon,
     image: "/images/care/visitas.png",
     alt: "Sylvia fazendo uma visita personalizada e cuidando de pets em casa",
-    title: "Visitas Personalizadas",
+    title: "Visitas personalizadas",
     description:
-      "Alimentação, troca de água fresca, higienização de caixas de areia ou tapetes higiênicos e muita interação e brincadeiras.",
+      "Alimentação, água fresca, limpeza da caixa de areia ou do tapete higiênico, e bastante brincadeira e companhia.",
   },
   {
     icon: WalkIcon,
     image: "/images/care/passeios.png",
     alt: "Sylvia passeando com um cachorro em uma rua arborizada",
-    title: "Passeios Revigorantes",
+    title: "Passeios",
     description:
-      "Exercício adaptado ao porte e energia do cão, garantindo gasto de energia saudável e segurança em cada passeio.",
+      "Exercício adaptado ao porte e à energia do cão, para gastar energia com segurança.",
   },
   {
     icon: ReportIcon,
     image: "/images/care/monitoramento.png",
     alt: "Sylvia registrando uma atualização enquanto cuida de cães e gatos",
-    title: "Monitoramento & Relatórios",
+    title: "Monitoramento e relatórios",
     description:
-      "Envio de fotos, vídeos diários e checklist de cada visita para que você acompanhe tudo de onde estiver.",
+      "Fotos, vídeos diários e um checklist de cada visita, para você acompanhar de onde estiver.",
   },
   {
     icon: MedicineIcon,
     image: "/images/care/saude.png",
     alt: "Sylvia acompanhando a rotina de saúde de um cachorro",
-    title: "Medicamentos & Rotina de Saúde",
+    title: "Medicamentos e rotina de saúde",
     description:
-      "Cumprimento rigoroso de horários de remédios, alimentação especial e cuidados veterinários prévios.",
+      "Horários de remédio seguidos à risca, alimentação especial e os cuidados veterinários que o pet já tem.",
   },
 ];
 
@@ -154,14 +154,13 @@ export function ServicesSection() {
         <div className="grid gap-10 lg:grid-cols-[0.82fr_1.18fr] lg:items-center lg:gap-16">
           <Reveal className="max-w-xl">
             <p className="text-sm font-bold text-primary">
-              Cuidado em camadas
+              O que eu faço
             </p>
             <h2 className="mt-4 font-display text-4xl leading-[0.98] tracking-[-0.04em] text-balance text-foreground sm:text-5xl lg:text-6xl">
-              Nossos serviços
+              Serviços
             </h2>
             <p className="mt-5 text-pretty text-muted-foreground sm:text-lg">
-              Cuidado sob medida para cada pet, com atenção em cada detalhe da
-              rotina.
+              Cada pet tem a sua rotina, e o atendimento segue ela.
             </p>
             <div
               className="mt-10 hidden max-w-xs flex-col gap-3 lg:flex"
