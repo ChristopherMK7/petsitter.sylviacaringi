@@ -8,7 +8,7 @@ export function SiteFooter() {
 
   return (
     <footer className="relative overflow-hidden">
-      <Reveal className="mx-auto mb-16 max-w-6xl rounded-2xl bg-primary px-6 py-20 text-center sm:mb-24 sm:py-28">
+      <Reveal className="mx-auto mb-16 max-w-6xl rounded-2xl bg-primary-strong px-6 py-20 text-center sm:mb-24 sm:py-28">
         <PawGlyph className="mx-auto h-8 w-8 text-acid" />
         <h2 className="mx-auto mt-6 max-w-2xl font-display text-4xl leading-[1.05] tracking-[-0.02em] text-balance text-on-primary sm:text-5xl">
           Seu pet merece o melhor cuidado enquanto você viaja ou trabalha.

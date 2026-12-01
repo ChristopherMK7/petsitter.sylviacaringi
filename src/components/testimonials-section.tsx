@@ -4,6 +4,8 @@ import { ReportIcon, WhatsAppIcon } from "./icons";
 import { Reveal } from "./reveal";
 
 /**
+ * NOT rendered in page.tsx on purpose: an empty testimonials block hurts trust.
+ * Add <TestimonialsSection /> back after #galeria once real depoimentos exist.
  * No real pet-sitting testimonials exist yet (see PRODUCT.md "Evidence on
  * Hand") — this ships as an honest placeholder, not fabricated quotes.
  * Replace with real depoimentos (name, quote, source) as soon as Sylvia has

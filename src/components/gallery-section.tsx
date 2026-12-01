@@ -4,6 +4,7 @@ import { useRef } from "react";
 import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
+import Image from "next/image";
 import { Reveal } from "./reveal";
 
 gsap.registerPlugin(useGSAP, ScrollTrigger);
@@ -67,13 +68,14 @@ export function GallerySection() {
               <figure
                 data-parallax-figure
                 data-offset={photo.offset}
-                className="group overflow-hidden rounded-2xl bg-muted shadow-[0_12px_28px_rgba(44,32,28,0.08)]"
+                className="group relative aspect-[4/5] overflow-hidden rounded-2xl bg-muted shadow-[0_12px_28px_rgba(44,32,28,0.08)]"
               >
-                <img
+                <Image
                   src={photo.src}
                   alt={photo.alt}
-                  loading="eager"
-                  className="block aspect-[4/5] w-full object-cover transition-transform duration-500 group-hover:scale-[1.025]"
+                  fill
+                  sizes="(max-width: 1023px) 50vw, 25vw"
+                  className="object-cover transition-transform duration-500 group-hover:scale-[1.025]"
                 />
               </figure>
             </Reveal>

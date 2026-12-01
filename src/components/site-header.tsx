@@ -28,7 +28,7 @@ export function SiteHeader() {
       window.lenisInstance.scrollTo(href, { offset: SCROLL_OFFSET });
     } else {
       const top = target.getBoundingClientRect().top + window.scrollY + SCROLL_OFFSET;
-      window.scrollTo({ top, behavior: "smooth" });
+      window.scrollTo({ top, behavior: "auto" });
     }
     history.pushState(null, "", href);
   }
@@ -72,7 +72,7 @@ export function SiteHeader() {
             href={waLink("Olá, Sylvia! Gostaria de saber mais sobre o cuidado domiciliar para o meu pet.")}
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="Falar com Sylvia no WhatsApp"
+            aria-label="Falar no WhatsApp com a Sylvia"
             className="inline-flex min-h-11 min-w-11 items-center justify-center gap-2 rounded-full bg-primary-strong px-4 py-2 text-sm font-bold text-on-primary shadow-sm transition-[transform,filter] hover:scale-105 hover:brightness-90 active:scale-95 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
           >
             <WhatsAppIcon className="h-4 w-4" />

@@ -3,7 +3,6 @@ import { DM_Sans, Fraunces } from "next/font/google";
 import "./globals.css";
 import { StructuredData } from "@/components/structured-data";
 import { SmoothScroll } from "@/components/smooth-scroll";
-import { ScrollProgress } from "@/components/scroll-progress";
 import {
   SITE_DESCRIPTION,
   SITE_NAME,
@@ -120,7 +119,6 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         */}
         <StructuredData />
         <SmoothScroll />
-        <ScrollProgress />
         <div className="relative z-10 flex min-h-full flex-1 flex-col">
           {children}
         </div>
