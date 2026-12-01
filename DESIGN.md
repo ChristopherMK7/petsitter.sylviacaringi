@@ -4,7 +4,7 @@
 
 **THESIS:** Trust is built through visible routine, not promises — the page shows what a visit looks like (report, checklist, walk) instead of just claiming "cuidado".
 
-**OWN-WORLD:** Photo-led editorial register, inherited from the approved `base` reference. Deep ink blue structures the page; electric blue drives action; citric yellow marks memorable care moments. The high-energy palette is balanced by candid, warm pet-care photography and generous pale-blue space.
+**OWN-WORLD:** Warm editorial register from the user-approved `paleta.md`: cream paper, coffee-brown structure, terracotta action. No secondary accent: the pet photography carries the remaining color. (The earlier ink-blue/electric-blue/citric palette is kept in `palettes/azul-tinta.css` with revert steps.)
 
 **STORY:** A tutor in Grande São Paulo who travels or works long hours sees Sylvia's in-home care approach, understands the pet stays home instead of going to a hotel/creche, and messages her on WhatsApp.
 
@@ -14,24 +14,26 @@
 
 ## Palette
 
-Approved base palette: ink blue structure, electric blue action and citric yellow highlights.
+Approved palette (`paleta.md`, 60/30/10). Alternative kept at `palettes/azul-tinta.css`.
 
 | Token | Hex | Role |
 |---|---|---|
-| `--background` | `#F6F7FF` | Pale blue paper — dominant field |
-| `--foreground` | `#101F46` | Deep ink — text, structure and dark timeline |
-| `--primary` | `#426CFF` | Electric blue — CTA/action |
-| `--primary-strong` | `#3158DF` | Electric blue hover/active |
-| `--on-primary` | `#FFFFFF` | Text on primary — ~4.34:1; buttons use bold/semibold weight to stay legible |
-| `--card` | `#FFFFFF` | Card surfaces |
-| `--muted` | `#DBE3FF` | Soft blue section backgrounds |
-| `--acid` | `#D6FF58` | Citric yellow highlight/note moments |
-| `--muted-foreground` | `#526387` | Secondary text |
-| `--border` | `#C8D3FA` | Dividers, card borders |
+| `--background` | `#FAF6F0` | Creme Areia, dominant field (60%) |
+| `--foreground` | `#2C201C` | Café Profundo, text, structure, dark timeline (30%) |
+| `--primary` | `#C05C3D` | Terracota, CTA fills and accents (10%) |
+| `--primary-strong` | `#A44A2E` | Hover/active fill and terracotta used as text (about 5:1 on cream) |
+| `--on-primary` | `#FFFFFF` | Text on primary, about 4.3:1: keep bold/semibold or large |
+| `--card` | `#FFFCF8` | Card surfaces |
+| `--muted` | `#EFE6D8` | Soft sand section backgrounds |
+| `--acid` | `#F1E0C5` | Sand highlight (token name inherited from the blue palette) |
+| `--muted-foreground` | `#6B5A52` | Secondary text (about 6:1 on cream) |
+| `--border` | `#E2D5C3` | Dividers, card borders |
+
+Plain `--primary` (`#C05C3D`) is about 4:1 on cream: use it for fills and hover states, `text-primary-strong` for text.
 
 ## Typography
 
-- **Display/headings:** Paytone One — `--font-paytone-one`, graphic and friendly without becoming childish.
+- **Display/headings:** Fraunces (variable, weight 600) — `--font-fraunces`, warm serif that fits the calm, in-home tone. Previously Paytone One.
 - **Body:** DM Sans — `--font-dm-sans`, direct and highly legible.
 
 ## Components
@@ -50,7 +52,8 @@ Icons are custom line-art SVGs in `icons.tsx` (no emoji, no external icon packag
 
 ## Known placeholders (replace when real content exists)
 
-- **Gallery:** four demonstrative pet images, visibly marked for replacement by real care records.
+- **Gallery:** four free animal-only photos from Unsplash (Unsplash License, no attribution required), captioned as illustrative, to be replaced by real care records. Files: `public/images/care/galeria-*.jpg`.
+- **Sylvia + pets images** (`sylvia-hero.png`, `visitas.png`, `passeios.png`, `monitoramento.png`, `saude.png`) are the user's own generated images and stay as they are.
 - **Testimonials:** structural placeholder only — no real pet-sitting depoimentos on hand yet.
 - **Pricing:** intentionally absent — site defers to WhatsApp contact, per `PRODUCT.md`.
 

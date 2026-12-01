@@ -44,7 +44,7 @@ export function SiteHeader() {
             handleNavClick(event, "#top");
           }}
         >
-          <PawGlyph className="h-6 w-6 text-primary transition-transform duration-300 group-hover:-rotate-12 group-hover:scale-110" />
+          <PawGlyph className="h-6 w-6 text-primary-strong transition-transform duration-300 group-hover:-rotate-12 group-hover:scale-110" />
           <span className="font-display text-lg font-semibold tracking-wide text-foreground">
             {CONTACT.name}
           </span>

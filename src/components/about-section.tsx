@@ -25,13 +25,13 @@ export function AboutSection() {
                   <span className="font-display text-4xl text-on-primary">SC</span>
                 </div>
               )}
-              <PawGlyph className="absolute -bottom-1 -right-1 h-9 w-9 rounded-full bg-background p-1.5 text-primary ring-2 ring-primary/40" />
+              <PawGlyph className="absolute -bottom-1 -right-1 h-9 w-9 rounded-full bg-background p-1.5 text-primary-strong ring-2 ring-primary/40" />
             </div>
           </Reveal>
 
           <div>
             <WipeReveal>
-              <h2 className="font-display text-4xl leading-[0.98] tracking-[-0.04em] text-balance text-foreground sm:text-5xl">
+              <h2 className="font-display text-4xl leading-[1.05] tracking-[-0.02em] text-balance text-foreground sm:text-5xl">
                 Sobre o cuidado
               </h2>
             </WipeReveal>

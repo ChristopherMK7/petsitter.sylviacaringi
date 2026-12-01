@@ -45,7 +45,7 @@ export function FaqSection() {
       </div>
       <div className="relative mx-auto max-w-3xl px-6">
         <Reveal>
-          <h2 className="font-display text-4xl leading-[0.98] tracking-[-0.04em] text-balance text-foreground sm:text-5xl">
+          <h2 className="font-display text-4xl leading-[1.05] tracking-[-0.02em] text-balance text-foreground sm:text-5xl">
             Dúvidas frequentes
           </h2>
         </Reveal>
@@ -69,7 +69,7 @@ export function FaqSection() {
                     {faq.question}
                     <ChevronDown
                       aria-hidden="true"
-                      className={`h-5 w-5 shrink-0 text-primary transition-transform duration-200 group-hover:scale-110 ${
+                      className={`h-5 w-5 shrink-0 text-primary-strong transition-transform duration-200 group-hover:scale-110 ${
                         isOpen ? "rotate-180" : ""
                       }`}
                     />

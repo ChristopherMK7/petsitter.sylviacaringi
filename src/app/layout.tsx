@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { DM_Sans, Paytone_One } from "next/font/google";
+import { DM_Sans, Fraunces } from "next/font/google";
 import "./globals.css";
 import { StructuredData } from "@/components/structured-data";
 import { SmoothScroll } from "@/components/smooth-scroll";
@@ -13,10 +13,9 @@ import {
   SOCIAL_IMAGE_ALT,
 } from "@/lib/seo";
 
-const paytoneOne = Paytone_One({
-  variable: "--font-paytone-one",
+const fraunces = Fraunces({
+  variable: "--font-fraunces",
   subsets: ["latin"],
-  weight: "400",
 });
 
 const dmSans = DM_Sans({
@@ -97,7 +96,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="pt-BR"
-      className={`${paytoneOne.variable} ${dmSans.variable} h-full antialiased`}
+      className={`${fraunces.variable} ${dmSans.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col bg-background text-foreground">
         {/*
@@ -106,7 +105,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           instead of just claiming "cuidado".
           OWN-WORLD: deep ink-blue structure, electric blue actions and
           citric-yellow highlights, inherited from the approved base;
-          photo-led editorial composition with Paytone One display and
+          photo-led editorial composition with Fraunces display and
           DM Sans body copy.
           STORY: a tutor in Grande São Paulo who travels/works long hours
           sees Sylvia's in-home care approach, understands the pet stays

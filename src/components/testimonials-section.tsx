@@ -16,7 +16,7 @@ export function TestimonialsSection() {
     <section id="depoimentos" className="bg-background py-24 sm:py-32">
       <div className="mx-auto max-w-6xl px-6">
         <Reveal className="max-w-2xl">
-          <h2 className="font-display text-4xl leading-[0.98] tracking-[-0.04em] text-balance text-foreground sm:text-5xl">
+          <h2 className="font-display text-4xl leading-[1.05] tracking-[-0.02em] text-balance text-foreground sm:text-5xl">
             O que dizem os tutores
           </h2>
           <p className="mt-4 text-pretty text-muted-foreground">
@@ -26,9 +26,9 @@ export function TestimonialsSection() {
 
         <Reveal
           delay={90}
-          className="mt-14 flex flex-col items-center gap-5 rounded-2xl border border-dashed border-primary/40 bg-card px-8 py-14 text-center shadow-[0_14px_34px_rgba(16,31,70,0.07)]"
+          className="mt-14 flex flex-col items-center gap-5 rounded-2xl border border-dashed border-primary/40 bg-card px-8 py-14 text-center shadow-[0_14px_34px_rgba(44,32,28,0.07)]"
         >
-          <span className="flex h-12 w-12 items-center justify-center rounded-full bg-primary/10 text-primary">
+          <span className="flex h-12 w-12 items-center justify-center rounded-full bg-primary/10 text-primary-strong">
             <ReportIcon className="h-6 w-6" />
           </span>
           <div className="max-w-md">

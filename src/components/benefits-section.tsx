@@ -95,7 +95,7 @@ export function BenefitsSection() {
     <section ref={sectionRef} className="bg-muted py-24 sm:py-32">
       <div className="mx-auto max-w-6xl px-6">
         <Reveal className="max-w-2xl">
-          <h2 className="font-display text-4xl leading-[0.98] tracking-[-0.04em] text-balance text-foreground sm:text-5xl">
+          <h2 className="font-display text-4xl leading-[1.05] tracking-[-0.02em] text-balance text-foreground sm:text-5xl">
             Por que escolher o cuidado domiciliar?
           </h2>
         </Reveal>

@@ -1,0 +1,24 @@
+/* Paleta ALTERNATIVA "Azul tinta" (a que o site usava antes da troca para terracota).
+   Para voltar:
+   1. Cole os tokens abaixo no :root de src/app/globals.css (substituindo os atuais).
+   2. Tipografia antiga: Paytone One nos títulos (layout.tsx / --font-display).
+   3. Valores fixos que acompanham (grep nos componentes):
+      sombras rgba(44,32,28,...)  -> rgba(16,31,70,...)
+      hero glow rgba(192,92,61,.28) -> rgba(66,108,255,.28)
+      how-it-works: linha #8a6f63 -> #8398ee, texto #e8dccf -> #d6dfff
+   Alternativa mais simples: git checkout eaa02ad -- src  (estado completo anterior). */
+:root {
+  --background: #f6f7ff;
+  --foreground: #101f46;
+  --muted-foreground: #526387;
+  --primary: #426cff;
+  --primary-strong: #3158df;
+  --on-primary: #ffffff;
+  --card: #ffffff;
+  --card-foreground: #101f46;
+  --muted: #dbe3ff;
+  --border: #c8d3fa;
+  --acid: #d6ff58;
+  --destructive: #b3261e;
+  --ring: #426cff;
+}

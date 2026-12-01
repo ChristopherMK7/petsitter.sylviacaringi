@@ -2,28 +2,28 @@
 @import "tw-animate-css";
 
 :root {
-  /* Photo-led editorial system inherited from base: ink blue structure,
-     electric blue action and citric yellow highlights. */
-  --background: #f6f7ff;
-  --foreground: #101f46;
-  --muted-foreground: #526387;
+  /* Warm editorial system (paleta.md): cream paper, coffee structure, terracotta action.
+     Pet photos carry the remaining color. Previous blue palette: palettes/azul-tinta.css */
+  --background: #faf6f0;
+  --foreground: #2c201c;
+  --muted-foreground: #6b5a52;
 
-  --primary: #426cff;
-  --primary-strong: #3158df;
+  --primary: #c05c3d;
+  --primary-strong: #a44a2e;
   --on-primary: #ffffff;
 
-  --card: #ffffff;
-  --card-foreground: #101f46;
-  --muted: #dbe3ff;
-  --border: #c8d3fa;
-  --acid: #d6ff58;
+  --card: #fffcf8;
+  --card-foreground: #2c201c;
+  --muted: #efe6d8;
+  --border: #e2d5c3;
+  --acid: #f1e0c5; /* sand highlight (token name kept from the blue palette) */
 
   --destructive: #b3261e;
-  --ring: #426cff;
+  --ring: #c05c3d;
 
   --header-height: 4.5rem;
 
-  --font-display: var(--font-paytone-one);
+  --font-display: var(--font-fraunces);
   --font-sans: var(--font-dm-sans);
 }
 
@@ -59,6 +59,13 @@ section[id] {
 
 html {
   scroll-behavior: smooth;
+}
+
+h1,
+h2,
+h3,
+.font-display {
+  font-weight: 600;
 }
 
 body {

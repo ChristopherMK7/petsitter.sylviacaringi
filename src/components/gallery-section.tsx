@@ -9,10 +9,10 @@ import { Reveal } from "./reveal";
 gsap.registerPlugin(useGSAP, ScrollTrigger);
 
 const PHOTOS = [
-  { src: "/images/care/galeria-1-demo.png", alt: "Cachorro observando a janela em um momento tranquilo", offset: -1 },
-  { src: "/images/care/galeria-2-demo.png", alt: "Gato descansando confortavelmente em casa", offset: 1 },
-  { src: "/images/care/galeria-3-demo.png", alt: "Cachorro brincando ao ar livre", offset: -0.6 },
-  { src: "/images/care/galeria-4-demo.png", alt: "Cachorro recebendo carinho durante uma visita", offset: 0.6 },
+  { src: "/images/care/galeria-gato-manta.jpg", alt: "Gato escondido sob uma manta, tranquilo em casa", offset: -1 },
+  { src: "/images/care/galeria-beagle.jpg", alt: "Beagle sorrindo durante o passeio", offset: 1 },
+  { src: "/images/care/galeria-caes-correndo.jpg", alt: "Dois cães correndo juntos ao pôr do sol", offset: -0.6 },
+  { src: "/images/care/galeria-border-collie.jpg", alt: "Border collie feliz na praia", offset: 0.6 },
 ];
 
 export function GallerySection() {
@@ -54,7 +54,7 @@ export function GallerySection() {
     <section ref={sectionRef} id="galeria" className="overflow-hidden bg-background py-24 sm:py-32">
       <div className="mx-auto max-w-6xl px-6">
         <Reveal className="max-w-2xl">
-          <h2 className="font-display text-4xl leading-[0.98] tracking-[-0.04em] text-balance text-foreground sm:text-5xl">
+          <h2 className="font-display text-4xl leading-[1.05] tracking-[-0.02em] text-balance text-foreground sm:text-5xl">
             Pequenos momentos do dia a dia
           </h2>
           <p className="mt-4 text-pretty text-muted-foreground">
@@ -67,19 +67,19 @@ export function GallerySection() {
               <figure
                 data-parallax-figure
                 data-offset={photo.offset}
-                className="group overflow-hidden rounded-2xl bg-muted shadow-[0_12px_28px_rgba(16,31,70,0.08)]"
+                className="group overflow-hidden rounded-2xl bg-muted shadow-[0_12px_28px_rgba(44,32,28,0.08)]"
               >
                 <img
                   src={photo.src}
                   alt={photo.alt}
                   loading="eager"
-                  className="block h-auto w-full transition-transform duration-500 group-hover:scale-[1.025]"
+                  className="block aspect-[4/5] w-full object-cover transition-transform duration-500 group-hover:scale-[1.025]"
                 />
               </figure>
             </Reveal>
           ))}
         </div>
-        <p className="mt-5 text-sm text-muted-foreground">Imagens demonstrativas. Em breve, registros reais dos atendimentos da Sylvia.</p>
+        <p className="mt-5 text-sm text-muted-foreground">Imagens ilustrativas de banco gratuito (Unsplash). Em breve, registros reais dos atendimentos da Sylvia.</p>
       </div>
     </section>
   );
